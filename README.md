@@ -64,6 +64,25 @@ import { BellIcon, CheckIcon } from "@/components/goodui/goodui-icons"
 
 This is the Core pack. Nine more packs with 444 icons (developer and AI, money and shops, messages and media, maps and weather, editors, health and bookings, office and learning, food and home, games and sport) come with [goodui Pro](https://goodui.dev/pricing). [Search all 567](https://goodui.dev/icons).
 
+### Colour icons
+
+Pop is a second set on the same grid: flat, filled icons built from layers that move on their own. The clapper swings inside the bell, the flame flickers under the rocket, the dots in the chat bubble hop one after another. 16 are free and MIT licensed.
+
+<a href="https://goodui.dev/icons"><img src=".github/assets/color-icons.png" alt="The 16 free goodui colour icons" width="100%"></a>
+
+```bash
+npx shadcn@latest add https://goodui.dev/r/color-icons.json
+```
+
+```tsx
+import { BellColorIcon, RocketColorIcon } from "@/components/goodui/goodui-color-icons"
+
+<RocketColorIcon size="xl" animate="loop" />
+<button><BellColorIcon animate /> Alerts</button>
+```
+
+`size` takes `xs`, `sm`, `md`, `lg`, `xl`, `2xl` or a number of pixels. `variant="mono"` draws the same icon in the colour of the text. 32 more colour icons come with [goodui Pro](https://goodui.dev/pricing).
+
 ## Install
 
 You need a React project with Tailwind CSS 4 and [shadcn/ui](https://ui.shadcn.com/docs/installation) set up. Then add anything by URL:

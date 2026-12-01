@@ -44,9 +44,9 @@ Recorded from the live previews at [goodui.dev](https://goodui.dev). Everything 
 
 ## Icons
 
-123 line icons on a 24 px grid, MIT licensed, in one file with no dependency. Every icon can draw itself stroke by stroke and has its own small motion (a bell rings, an arrow steps, a heart beats), in CSS only. The names match lucide-react. There is a React Native file too.
+123 icons on a 24 px grid, MIT licensed, in one file with no dependency, and each of them in ten styles: line, solid, duotone, bulk, colour, gradient, glass, block, neon and sticker. A style is one prop on the same icon, so there is no second set to keep in step. Every icon can draw itself stroke by stroke and has its own small motion (a bell rings, an arrow steps, a heart beats), in CSS only, and its style joins in: a block is pressed, a neon tube flickers on. The names match lucide-react. There is a React Native file too, with the same ten styles.
 
-<a href="https://goodui.dev/icons"><img src=".github/assets/icons.png" alt="The 123 free goodui icons" width="100%"></a>
+<a href="https://goodui.dev/icons"><img src=".github/assets/icon-styles.png" alt="Twelve of the free goodui icons in the ten styles" width="100%"></a>
 
 ```bash
 npx shadcn@latest add https://goodui.dev/r/icons.json          # React
@@ -54,13 +54,18 @@ npx shadcn@latest add https://goodui.dev/native/r/icons.json   # React Native
 ```
 
 ```tsx
-import { BellIcon, CheckIcon } from "@/components/goodui/goodui-icons"
+import { BellIcon, CheckIcon, HeartIcon } from "@/components/goodui/goodui-icons"
 
 <button><CheckIcon draw /> Save</button>
 <button><BellIcon animate /> Alerts</button>
+<HeartIcon variant="solid" />
+<HeartIcon variant="glass" hue="pink" />
+<CheckIcon weight="bold" />
 ```
 
-`draw` and `animate` play when the button is hovered or focused. Both also take `"hover"` and `"mount"`, and `animate` takes `"loop"`.
+`draw` and `animate` play when the button is hovered or focused. Both also take `"hover"` and `"mount"`, and `animate` takes `"loop"`. `variant` picks the style, `hue` one of ten colour families for the colour styles (every icon has a default that suits it), and `weight` one of four line weights, thin to bold.
+
+<a href="https://goodui.dev/icons"><img src=".github/assets/icons.png" alt="The 123 free goodui icons" width="100%"></a>
 
 This is the Core pack. Nine more packs with 444 icons (developer and AI, money and shops, messages and media, maps and weather, editors, health and bookings, office and learning, food and home, games and sport) come with [goodui Pro](https://goodui.dev/pricing). [Search all 567](https://goodui.dev/icons).
 

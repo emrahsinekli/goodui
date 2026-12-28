@@ -159,6 +159,12 @@ Claude Code, Cursor, Codex and others can search and install goodui by themselve
 
 **How does it compare with other libraries?** [Twelve shadcn/ui libraries side by side](https://goodui.dev/shadcn-component-libraries), with prices and sources.
 
+## Guides
+
+What to use for one job, with the good free options from other projects too:
+
+[Timeline](https://goodui.dev/shadcn/timeline) · [File tree](https://goodui.dev/shadcn/file-tree) · [Time picker](https://goodui.dev/shadcn/time-picker) · [Sidebar](https://goodui.dev/shadcn/sidebar) · [Command palette](https://goodui.dev/shadcn/command-palette) · [Multi-select](https://goodui.dev/shadcn/multi-select) · [Login page](https://goodui.dev/shadcn/login-page) · [Pricing page](https://goodui.dev/shadcn/pricing-page) · [World map](https://goodui.dev/shadcn/world-map) · [AI agent dashboard](https://goodui.dev/shadcn/ai-agent-dashboard) · [Dashboard](https://goodui.dev/shadcn/dashboard) · [Data table](https://goodui.dev/shadcn/data-table) · [Charts](https://goodui.dev/shadcn/charts) · [AI chat](https://goodui.dev/shadcn/ai-chat) · [Calendar](https://goodui.dev/shadcn/calendar) · [Forms](https://goodui.dev/shadcn/forms) · [Kanban](https://goodui.dev/shadcn/kanban) · [File upload](https://goodui.dev/shadcn/file-upload) · [Editor](https://goodui.dev/shadcn/editor) · [Node editor](https://goodui.dev/shadcn/node-editor)
+
 ## What's here
 
 ### Blocks (39)
@@ -274,11 +280,11 @@ Finished pages you start from instead of a blank file: four complete Next.js sit
 
 ## Pro
 
-This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/pricing) adds **more than 200 Pro components**, 111 more blocks, the templates above and the React Native screens and apps. None of that is in this repository: Pro installs with the same shadcn CLI and a license key.
+This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/pricing) adds **270 Pro components**, 111 more blocks, the templates above and the React Native screens and apps. None of that is in this repository: Pro installs with the same shadcn CLI and a license key.
 
 ### Muster
 
-One whole product look made of the same small dots: four full pages, charts, controls and 69 icons. In the shop dashboard every dot is one order, and choosing "Country" makes the orders walk into countries. The colours, the shape of the dots and the speed are set in one place. [See it live](https://goodui.dev/muster).
+70 parts made of the same small dots: nine full pages (four of them dashboards), charts, a table, a board, form controls, dialogs, navigation and 69 icons. In the shop dashboard every dot is one order, and choosing "Country" makes the orders walk into countries. The colours, the shape of the dots and the speed are set in one place. [See it live](https://goodui.dev/muster).
 
 <table>
 <tr>
@@ -288,6 +294,14 @@ One whole product look made of the same small dots: four full pages, charts, con
 <tr>
 <td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-saas-dashboard"><img src=".github/assets/muster/saas-dashboard.webp" alt="SaaS dashboard: Revenue, funnel, plans and renewals." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-saas-dashboard"><b>SaaS dashboard</b></a><br><sub>Revenue, funnel, plans and renewals.</sub></td>
 <td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-landing"><img src=".github/assets/muster/landing.webp" alt="Landing page: The dots answer the next question as you scroll." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-landing"><b>Landing page</b></a><br><sub>The dots answer the next question as you scroll.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-analytics-dashboard"><img src=".github/assets/muster/analytics-dashboard.webp" alt="Web analytics: Visitors, a world map, pages and paths." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-analytics-dashboard"><b>Web analytics</b></a><br><sub>Visitors, a world map, pages and paths.</sub></td>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-flow"><img src=".github/assets/muster/flow.webp" alt="Flow: Every dot is a visitor on the way." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-flow"><b>Flow</b></a><br><sub>Every dot is a visitor on the way.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-map"><img src=".github/assets/muster/map.webp" alt="World map: One file, no map service." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-map"><b>World map</b></a><br><sub>One file, no map service.</sub></td>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-pricing"><img src=".github/assets/muster/pricing.webp" alt="Pricing page: Your team walks to the plan that holds it." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-pricing"><b>Pricing page</b></a><br><sub>Your team walks to the plan that holds it.</sub></td>
 </tr>
 </table>
 

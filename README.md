@@ -1,11 +1,12 @@
 <h1 align="center">goodui</h1>
 
-<p align="center">Free, MIT-licensed animated React components and app blocks for shadcn/ui.<br>You get the source, in your project. No runtime package.</p>
+<p align="center">Free, MIT-licensed animated React components and app blocks for shadcn/ui.<br>You get the source, in your project. No runtime package.<br>React 19, Tailwind CSS v4, TypeScript.</p>
 
 <p align="center">
   <a href="https://goodui.dev"><b>Live previews</b></a> &nbsp;·&nbsp;
   <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="#whats-here"><b>What's here</b></a> &nbsp;·&nbsp;
+  <a href="#run-the-examples"><b>Examples</b></a> &nbsp;·&nbsp;
   <a href="#icons"><b>Icons</b></a> &nbsp;·&nbsp;
   <a href="#templates"><b>Templates</b></a> &nbsp;·&nbsp;
   <a href="https://goodui.dev/pricing"><b>Pro</b></a>
@@ -41,6 +42,30 @@ Recorded from the live previews at [goodui.dev](https://goodui.dev). Everything 
 <td width="50%" valign="top"><b>132 components, 39 blocks</b><br><sub>See the <a href="https://goodui.dev/components">full gallery</a>.</sub></td>
 </tr>
 </table>
+
+## Run the examples
+
+Five finished screens, the 132 component demos and the 39 blocks run from this repository:
+
+```bash
+git clone https://github.com/emrahsinekli/goodui.git
+cd goodui && npm install && npm run dev
+```
+
+Each screen is one file made only of free components, with the install command in its first lines. Copy it into your app and put your data in.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="examples/src/screens/dashboard.tsx"><img src=".github/assets/screens/dashboard.webp" alt="Dashboard: Figures that roll when the period changes, live orders, four kinds of chart." width="100%"></a><br><a href="examples/src/screens/dashboard.tsx"><b>Dashboard</b></a><br><sub>Figures that roll when the period changes, live orders, four kinds of chart.</sub></td>
+<td width="50%" valign="top"><a href="examples/src/screens/assistant.tsx"><img src=".github/assets/screens/assistant.webp" alt="AI assistant: Reasoning, tool calls, a streamed answer and a plan with live steps." width="100%"></a><br><a href="examples/src/screens/assistant.tsx"><b>AI assistant</b></a><br><sub>Reasoning, tool calls, a streamed answer and a plan with live steps.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="examples/src/screens/settings.tsx"><img src=".github/assets/screens/settings.webp" alt="Settings: Tabs, tags, switches, a range slider and hold to confirm." width="100%"></a><br><a href="examples/src/screens/settings.tsx"><b>Settings</b></a><br><sub>Tabs, tags, switches, a range slider and hold to confirm.</sub></td>
+<td width="50%" valign="top"><a href="examples/src/screens/landing.tsx"><img src=".github/assets/screens/landing.webp" alt="Landing page: Text reveal, marquee, spotlight cards, prices and questions." width="100%"></a><br><a href="examples/src/screens/landing.tsx"><b>Landing page</b></a><br><sub>Text reveal, marquee, spotlight cards, prices and questions.</sub></td>
+</tr>
+</table>
+
+The fifth is a [sign-in page](examples/src/screens/sign-in.tsx) with a one-time code. More in [examples/README.md](examples/README.md).
 
 ## Icons
 
@@ -112,6 +137,27 @@ npx shadcn@latest add @goodui/hold-to-confirm
 ```
 
 Components land in `components/goodui/`, and their dependencies come along. The source is yours to edit.
+
+## With an AI agent
+
+Claude Code, Cursor, Codex and others can search and install goodui by themselves:
+
+- **MCP server:** `https://goodui.dev/api/mcp` (Streamable HTTP). In Claude Code: `claude mcp add --transport http goodui https://goodui.dev/api/mcp`
+- **Skill:** `npx skills add emrahsinekli/goodui-skill` sets a design direction, installs components, then checks the page in a real browser
+- **Plain text:** [llms.txt](https://goodui.dev/llms.txt) lists every item, and each component page has a Markdown version
+- **In this repository:** [AGENTS.md](AGENTS.md)
+
+## Questions
+
+**Is it free for commercial work?** Yes. Everything in this repository is MIT licensed. Change it and ship it in client work.
+
+**Does it replace shadcn/ui?** No, it sits on top. It reads the same CSS variables and installs with the same CLI, next to the components you already have.
+
+**Does it work without Next.js?** Yes. The examples here are a Vite app. Any React 19 project with Tailwind CSS v4 works.
+
+**Which animation library does it use?** [Motion](https://motion.dev) where a spring or a layout change needs it, CSS everywhere else. Motion is reduced for people who asked for that.
+
+**How does it compare with other libraries?** [Twelve shadcn/ui libraries side by side](https://goodui.dev/shadcn-component-libraries), with prices and sources.
 
 ## What's here
 
@@ -228,9 +274,24 @@ Finished pages you start from instead of a blank file: four complete Next.js sit
 
 ## Pro
 
-This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/pricing) adds **150 Pro components**, 111 more blocks, the templates above and the React Native screens and apps. None of that is in this repository: Pro installs with the same shadcn CLI and a license key.
+This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/pricing) adds **more than 200 Pro components**, 111 more blocks, the templates above and the React Native screens and apps. None of that is in this repository: Pro installs with the same shadcn CLI and a license key.
 
-**Added this week**
+### Muster
+
+One whole product look made of the same small dots: four full pages, charts, controls and 69 icons. In the shop dashboard every dot is one order, and choosing "Country" makes the orders walk into countries. The colours, the shape of the dots and the speed are set in one place. [See it live](https://goodui.dev/muster).
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-dashboard"><img src=".github/assets/muster/dashboard.webp" alt="Shop dashboard: Every dot is an order." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-dashboard"><b>Shop dashboard</b></a><br><sub>Every dot is an order.</sub></td>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-agents-dashboard"><img src=".github/assets/muster/agents-dashboard.webp" alt="AI agents dashboard: Every dot is a task. One that is stuck walks out and asks you." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-agents-dashboard"><b>AI agents dashboard</b></a><br><sub>Every dot is a task. One that is stuck walks out and asks you.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-saas-dashboard"><img src=".github/assets/muster/saas-dashboard.webp" alt="SaaS dashboard: Revenue, funnel, plans and renewals." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-saas-dashboard"><b>SaaS dashboard</b></a><br><sub>Revenue, funnel, plans and renewals.</sub></td>
+<td width="50%" valign="top"><a href="https://goodui.dev/components/pro/muster-landing"><img src=".github/assets/muster/landing.webp" alt="Landing page: The dots answer the next question as you scroll." width="100%"></a><br><a href="https://goodui.dev/components/pro/muster-landing"><b>Landing page</b></a><br><sub>The dots answer the next question as you scroll.</sub></td>
+</tr>
+</table>
+
+### Single pieces
 
 <table>
 <tr>
@@ -247,8 +308,6 @@ This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/p
 </tr>
 </table>
 
-**More from Pro**
-
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://goodui.dev/components/pro/holo-card"><img src=".github/assets/pro/holo-card.gif" alt="Holo card: Foil that follows the pointer and the light." width="100%"></a><br><a href="https://goodui.dev/components/pro/holo-card"><b>Holo card</b></a><br><sub>Foil that follows the pointer and the light.</sub></td>
@@ -264,7 +323,7 @@ This repository holds the free part of goodui. [goodui Pro](https://goodui.dev/p
 </tr>
 </table>
 
-<p align="center"><a href="https://goodui.dev/components/pro"><b>See all 150 Pro components</b></a> &nbsp;·&nbsp; <a href="https://goodui.dev/pricing"><b>Pricing</b></a> (one payment, lifetime updates, 14-day refund)</p>
+<p align="center"><a href="https://goodui.dev/components/pro"><b>See all Pro components</b></a> &nbsp;·&nbsp; <a href="https://goodui.dev/pricing"><b>Pricing</b></a> (one payment, lifetime updates, 14-day refund)</p>
 
 Everything here stays free and MIT licensed.
 
@@ -276,6 +335,8 @@ registry/blocks/       block source
 components/slotgrid/   scheduler engine
 lib/                   motion, sounds and locale helpers
 docs/                  usage guides
+examples/              Vite app: finished screens and every demo
+AGENTS.md              notes for coding agents
 registry.json          shadcn registry manifest
 ```
 

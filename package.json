@@ -3,7 +3,13 @@
   "private": true,
   "license": "MIT",
   "homepage": "https://goodui.dev",
+  "repository": "github:emrahsinekli/goodui",
+  "workspaces": [
+    "examples"
+  ],
   "scripts": {
+    "dev": "npm run dev -w examples",
+    "build": "npm run build -w examples",
     "registry:build": "npx shadcn@latest build"
   }
 }

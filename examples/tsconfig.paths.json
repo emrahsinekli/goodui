@@ -1,0 +1,603 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/components/slotgrid/core": [
+        "../components/slotgrid/core.ts"
+      ],
+      "@/components/slotgrid/scheduler": [
+        "../components/slotgrid/scheduler.tsx"
+      ],
+      "@/lib/goodui-sounds": [
+        "../lib/sounds.ts"
+      ],
+      "@/lib/goodui-motion": [
+        "../lib/motion.tsx"
+      ],
+      "@/lib/goodui-idle": [
+        "../lib/goodui-idle.tsx"
+      ],
+      "@/lib/goodui-locale": [
+        "../lib/locale.ts"
+      ],
+      "@/lib/goodui-locales/en": [
+        "../lib/locales/en.ts"
+      ],
+      "@/lib/goodui-locales/tr": [
+        "../lib/locales/tr.ts"
+      ],
+      "@/lib/goodui-locales/de": [
+        "../lib/locales/de.ts"
+      ],
+      "@/lib/goodui-locales/fr": [
+        "../lib/locales/fr.ts"
+      ],
+      "@/lib/goodui-locales/es": [
+        "../lib/locales/es.ts"
+      ],
+      "@/lib/goodui-locales/it": [
+        "../lib/locales/it.ts"
+      ],
+      "@/lib/goodui-locales/pt-BR": [
+        "../lib/locales/pt-BR.ts"
+      ],
+      "@/lib/goodui-locales/nl": [
+        "../lib/locales/nl.ts"
+      ],
+      "@/lib/goodui-locales/pl": [
+        "../lib/locales/pl.ts"
+      ],
+      "@/lib/goodui-locales/ru": [
+        "../lib/locales/ru.ts"
+      ],
+      "@/lib/goodui-locales/hi": [
+        "../lib/locales/hi.ts"
+      ],
+      "@/lib/goodui-locales/id": [
+        "../lib/locales/id.ts"
+      ],
+      "@/lib/goodui-locales/vi": [
+        "../lib/locales/vi.ts"
+      ],
+      "@/lib/goodui-locales/th": [
+        "../lib/locales/th.ts"
+      ],
+      "@/lib/goodui-locales/ja": [
+        "../lib/locales/ja.ts"
+      ],
+      "@/lib/goodui-locales/ko": [
+        "../lib/locales/ko.ts"
+      ],
+      "@/lib/goodui-locales/zh-CN": [
+        "../lib/locales/zh-CN.ts"
+      ],
+      "@/lib/goodui-locales/ar": [
+        "../lib/locales/ar.ts"
+      ],
+      "@/lib/goodui-locales/he": [
+        "../lib/locales/he.ts"
+      ],
+      "@/components/goodui/scheduler-week": [
+        "../registry/blocks/scheduling/scheduler-week.tsx"
+      ],
+      "@/components/goodui/resource-timeline": [
+        "../registry/blocks/scheduling/resource-timeline.tsx"
+      ],
+      "@/components/goodui/slot-picker": [
+        "../registry/blocks/scheduling/slot-picker.tsx"
+      ],
+      "@/components/goodui/today-schedule": [
+        "../registry/blocks/scheduling/today-schedule.tsx"
+      ],
+      "@/components/goodui/kpi-cards": [
+        "../registry/blocks/dashboard/kpi-cards.tsx"
+      ],
+      "@/components/goodui/notification-settings": [
+        "../registry/blocks/settings/notification-settings.tsx"
+      ],
+      "@/components/goodui/sign-in-split": [
+        "../registry/blocks/auth/sign-in-split.tsx"
+      ],
+      "@/components/goodui/otp-verify": [
+        "../registry/blocks/auth/otp-verify.tsx"
+      ],
+      "@/components/goodui/setup-checklist": [
+        "../registry/blocks/onboarding/setup-checklist.tsx"
+      ],
+      "@/components/goodui/empty-states": [
+        "../registry/blocks/onboarding/empty-states.tsx"
+      ],
+      "@/components/goodui/contacts-directory": [
+        "../registry/blocks/tables/contacts-directory.tsx"
+      ],
+      "@/components/goodui/usage-meters": [
+        "../registry/blocks/billing/usage-meters.tsx"
+      ],
+      "@/components/goodui/activity-feed": [
+        "../registry/blocks/notifications/activity-feed.tsx"
+      ],
+      "@/components/goodui/whats-new": [
+        "../registry/blocks/notifications/whats-new.tsx"
+      ],
+      "@/components/goodui/prompt-composer": [
+        "../registry/blocks/ai/prompt-composer.tsx"
+      ],
+      "@/components/goodui/profile-settings": [
+        "../registry/blocks/settings/profile-settings.tsx"
+      ],
+      "@/components/goodui/localization-settings": [
+        "../registry/blocks/settings/localization-settings.tsx"
+      ],
+      "@/components/goodui/password-reset": [
+        "../registry/blocks/auth/password-reset.tsx"
+      ],
+      "@/components/goodui/magic-link-sent": [
+        "../registry/blocks/auth/magic-link-sent.tsx"
+      ],
+      "@/components/goodui/usage-alerts": [
+        "../registry/blocks/billing/usage-alerts.tsx"
+      ],
+      "@/components/goodui/activity-heatmap": [
+        "../registry/blocks/dashboard/activity-heatmap.tsx"
+      ],
+      "@/components/goodui/approvals-queue": [
+        "../registry/blocks/tables/approvals-queue.tsx"
+      ],
+      "@/components/goodui/page-header-actions": [
+        "../registry/blocks/app-shell/page-header-actions.tsx"
+      ],
+      "@/components/goodui/day-agenda": [
+        "../registry/blocks/scheduling/day-agenda.tsx"
+      ],
+      "@/components/goodui/waitlist-manager": [
+        "../registry/blocks/scheduling/waitlist-manager.tsx"
+      ],
+      "@/components/goodui/hero-product-shot": [
+        "../registry/blocks/marketing/hero-product-shot.tsx"
+      ],
+      "@/components/goodui/logo-cloud-marquee": [
+        "../registry/blocks/marketing/logo-cloud-marquee.tsx"
+      ],
+      "@/components/goodui/faq-accordion": [
+        "../registry/blocks/marketing/faq-accordion.tsx"
+      ],
+      "@/components/goodui/stats-band": [
+        "../registry/blocks/marketing/stats-band.tsx"
+      ],
+      "@/components/goodui/newsletter-signup": [
+        "../registry/blocks/marketing/newsletter-signup.tsx"
+      ],
+      "@/components/goodui/import-progress": [
+        "../registry/blocks/onboarding/import-progress.tsx"
+      ],
+      "@/components/goodui/order-tracking": [
+        "../registry/blocks/commerce/order-tracking.tsx"
+      ],
+      "@/components/goodui/client-profile": [
+        "../registry/blocks/booking/client-profile.tsx"
+      ],
+      "@/components/goodui/gift-card-issue": [
+        "../registry/blocks/booking/gift-card-issue.tsx"
+      ],
+      "@/components/goodui/consent-form": [
+        "../registry/blocks/booking/consent-form.tsx"
+      ],
+      "@/components/goodui/prompt-library": [
+        "../registry/blocks/ai/prompt-library.tsx"
+      ],
+      "@/components/goodui/fine-tune-jobs": [
+        "../registry/blocks/ai/fine-tune-jobs.tsx"
+      ],
+      "@/components/goodui/schema-browser": [
+        "../registry/blocks/tables/schema-browser.tsx"
+      ],
+      "@/components/goodui/export-center": [
+        "../registry/blocks/tables/export-center.tsx"
+      ],
+      "@/components/goodui/number-flow": [
+        "../registry/components/numbers/number-flow.tsx"
+      ],
+      "@/components/goodui/shimmer-button": [
+        "../registry/components/buttons/shimmer-button.tsx"
+      ],
+      "@/components/goodui/tabs-indicator": [
+        "../registry/components/navigation/tabs-indicator.tsx"
+      ],
+      "@/components/goodui/segmented-control": [
+        "../registry/components/navigation/segmented-control.tsx"
+      ],
+      "@/components/goodui/stepper": [
+        "../registry/components/navigation/stepper.tsx"
+      ],
+      "@/components/goodui/dock": [
+        "../registry/components/navigation/dock.tsx"
+      ],
+      "@/components/goodui/bottom-nav": [
+        "../registry/components/navigation/bottom-nav.tsx"
+      ],
+      "@/components/goodui/command-palette-morph": [
+        "../registry/components/navigation/command-palette-morph.tsx"
+      ],
+      "@/components/goodui/morphing-dialog": [
+        "../registry/components/overlays/morphing-dialog.tsx"
+      ],
+      "@/components/goodui/drawer-spring": [
+        "../registry/components/overlays/drawer-spring.tsx"
+      ],
+      "@/components/goodui/popover-morph": [
+        "../registry/components/overlays/popover-morph.tsx"
+      ],
+      "@/components/goodui/tooltip-animated": [
+        "../registry/components/overlays/tooltip-animated.tsx"
+      ],
+      "@/components/goodui/dropdown-stagger": [
+        "../registry/components/overlays/dropdown-stagger.tsx"
+      ],
+      "@/components/goodui/accordion-height": [
+        "../registry/components/lists/accordion-height.tsx"
+      ],
+      "@/components/goodui/list-reorder": [
+        "../registry/components/lists/list-reorder.tsx"
+      ],
+      "@/components/goodui/table-row-presence": [
+        "../registry/components/lists/table-row-presence.tsx"
+      ],
+      "@/components/goodui/animated-list": [
+        "../registry/components/lists/animated-list.tsx"
+      ],
+      "@/components/goodui/tree-expand": [
+        "../registry/components/lists/tree-expand.tsx"
+      ],
+      "@/components/goodui/expandable-row-list": [
+        "../registry/components/lists/expandable-row-list.tsx"
+      ],
+      "@/components/goodui/tag-input": [
+        "../registry/components/inputs/tag-input.tsx"
+      ],
+      "@/components/goodui/otp-input": [
+        "../registry/components/inputs/otp-input.tsx"
+      ],
+      "@/components/goodui/floating-label-input": [
+        "../registry/components/inputs/floating-label-input.tsx"
+      ],
+      "@/components/goodui/vanish-input": [
+        "../registry/components/inputs/vanish-input.tsx"
+      ],
+      "@/components/goodui/input-shake": [
+        "../registry/components/inputs/input-shake.tsx"
+      ],
+      "@/components/goodui/switch-spring": [
+        "../registry/components/inputs/switch-spring.tsx"
+      ],
+      "@/components/goodui/checkbox-draw": [
+        "../registry/components/inputs/checkbox-draw.tsx"
+      ],
+      "@/components/goodui/slider-tooltip": [
+        "../registry/components/inputs/slider-tooltip.tsx"
+      ],
+      "@/components/goodui/search-expand": [
+        "../registry/components/inputs/search-expand.tsx"
+      ],
+      "@/components/goodui/file-drop-pulse": [
+        "../registry/components/inputs/file-drop-pulse.tsx"
+      ],
+      "@/components/goodui/ripple-button": [
+        "../registry/components/buttons/ripple-button.tsx"
+      ],
+      "@/components/goodui/rainbow-button": [
+        "../registry/components/buttons/rainbow-button.tsx"
+      ],
+      "@/components/goodui/border-beam-button": [
+        "../registry/components/buttons/border-beam-button.tsx"
+      ],
+      "@/components/goodui/magnetic-button": [
+        "../registry/components/buttons/magnetic-button.tsx"
+      ],
+      "@/components/goodui/stateful-button": [
+        "../registry/components/buttons/stateful-button.tsx"
+      ],
+      "@/components/goodui/copy-button": [
+        "../registry/components/buttons/copy-button.tsx"
+      ],
+      "@/components/goodui/hold-to-confirm": [
+        "../registry/components/buttons/hold-to-confirm.tsx"
+      ],
+      "@/components/goodui/liquid-glass-button": [
+        "../registry/components/buttons/liquid-glass-button.tsx"
+      ],
+      "@/components/goodui/theme-toggle": [
+        "../registry/components/buttons/theme-toggle.tsx"
+      ],
+      "@/components/goodui/text-reveal": [
+        "../registry/components/text/text-reveal.tsx"
+      ],
+      "@/components/goodui/typewriter": [
+        "../registry/components/text/typewriter.tsx"
+      ],
+      "@/components/goodui/word-rotate": [
+        "../registry/components/text/word-rotate.tsx"
+      ],
+      "@/components/goodui/shiny-text": [
+        "../registry/components/text/shiny-text.tsx"
+      ],
+      "@/components/goodui/gradient-text": [
+        "../registry/components/text/gradient-text.tsx"
+      ],
+      "@/components/goodui/scramble-text": [
+        "../registry/components/text/scramble-text.tsx"
+      ],
+      "@/components/goodui/highlighter": [
+        "../registry/components/text/highlighter.tsx"
+      ],
+      "@/components/goodui/text-morph": [
+        "../registry/components/text/text-morph.tsx"
+      ],
+      "@/components/goodui/scroll-velocity": [
+        "../registry/components/text/scroll-velocity.tsx"
+      ],
+      "@/components/goodui/spotlight-card": [
+        "../registry/components/cards/spotlight-card.tsx"
+      ],
+      "@/components/goodui/tilt-card": [
+        "../registry/components/cards/tilt-card.tsx"
+      ],
+      "@/components/goodui/border-beam": [
+        "../registry/components/cards/border-beam.tsx"
+      ],
+      "@/components/goodui/glow-border": [
+        "../registry/components/cards/glow-border.tsx"
+      ],
+      "@/components/goodui/progressive-blur": [
+        "../registry/components/cards/progressive-blur.tsx"
+      ],
+      "@/components/goodui/expandable-card": [
+        "../registry/components/cards/expandable-card.tsx"
+      ],
+      "@/components/goodui/dot-grid": [
+        "../registry/components/backgrounds/dot-grid.tsx"
+      ],
+      "@/components/goodui/flickering-grid": [
+        "../registry/components/backgrounds/flickering-grid.tsx"
+      ],
+      "@/components/goodui/aurora": [
+        "../registry/components/backgrounds/aurora.tsx"
+      ],
+      "@/components/goodui/particles": [
+        "../registry/components/backgrounds/particles.tsx"
+      ],
+      "@/components/goodui/marquee": [
+        "../registry/components/backgrounds/marquee.tsx"
+      ],
+      "@/components/goodui/counter-up": [
+        "../registry/components/numbers/counter-up.tsx"
+      ],
+      "@/components/goodui/meter": [
+        "../registry/components/numbers/meter.tsx"
+      ],
+      "@/components/goodui/progress": [
+        "../registry/components/numbers/progress.tsx"
+      ],
+      "@/components/goodui/circular-progress": [
+        "../registry/components/numbers/circular-progress.tsx"
+      ],
+      "@/components/goodui/sparkline-draw": [
+        "../registry/components/numbers/sparkline-draw.tsx"
+      ],
+      "@/components/goodui/delta-badge": [
+        "../registry/components/numbers/delta-badge.tsx"
+      ],
+      "@/components/goodui/cell-flash": [
+        "../registry/components/numbers/cell-flash.tsx"
+      ],
+      "@/components/goodui/toast-stack": [
+        "../registry/components/feedback/toast-stack.tsx"
+      ],
+      "@/components/goodui/notification-badge": [
+        "../registry/components/feedback/notification-badge.tsx"
+      ],
+      "@/components/goodui/skeleton-auto": [
+        "../registry/components/feedback/skeleton-auto.tsx"
+      ],
+      "@/components/goodui/spinners": [
+        "../registry/components/feedback/spinners.tsx"
+      ],
+      "@/components/goodui/multi-step-loader": [
+        "../registry/components/feedback/multi-step-loader.tsx"
+      ],
+      "@/components/goodui/confetti": [
+        "../registry/components/feedback/confetti.tsx"
+      ],
+      "@/components/goodui/success-check": [
+        "../registry/components/feedback/success-check.tsx"
+      ],
+      "@/components/goodui/button": [
+        "../registry/components/core/button.tsx"
+      ],
+      "@/components/goodui/badge": [
+        "../registry/components/core/badge.tsx"
+      ],
+      "@/components/goodui/card": [
+        "../registry/components/core/card.tsx"
+      ],
+      "@/components/goodui/input": [
+        "../registry/components/core/input.tsx"
+      ],
+      "@/components/goodui/avatar": [
+        "../registry/components/core/avatar.tsx"
+      ],
+      "@/components/goodui/alert": [
+        "../registry/components/core/alert.tsx"
+      ],
+      "@/components/goodui/tabs": [
+        "../registry/components/core/tabs.tsx"
+      ],
+      "@/components/goodui/switch": [
+        "../registry/components/core/switch.tsx"
+      ],
+      "@/components/goodui/checkbox": [
+        "../registry/components/core/checkbox.tsx"
+      ],
+      "@/components/goodui/separator": [
+        "../registry/components/core/separator.tsx"
+      ],
+      "@/components/goodui/breadcrumb": [
+        "../registry/components/core/breadcrumb.tsx"
+      ],
+      "@/components/goodui/pagination": [
+        "../registry/components/core/pagination.tsx"
+      ],
+      "@/components/goodui/heading": [
+        "../registry/components/core/heading.tsx"
+      ],
+      "@/components/goodui/text": [
+        "../registry/components/core/text.tsx"
+      ],
+      "@/components/goodui/link": [
+        "../registry/components/core/link.tsx"
+      ],
+      "@/components/goodui/kbd": [
+        "../registry/components/core/kbd.tsx"
+      ],
+      "@/components/goodui/stat-card": [
+        "../registry/components/core/stat-card.tsx"
+      ],
+      "@/components/goodui/select": [
+        "../registry/components/core/select.tsx"
+      ],
+      "@/components/goodui/dialog": [
+        "../registry/components/core/dialog.tsx"
+      ],
+      "@/components/goodui/tooltip": [
+        "../registry/components/core/tooltip.tsx"
+      ],
+      "@/components/goodui/popover": [
+        "../registry/components/core/popover.tsx"
+      ],
+      "@/components/goodui/dropdown-menu": [
+        "../registry/components/core/dropdown-menu.tsx"
+      ],
+      "@/components/goodui/combobox": [
+        "../registry/components/core/combobox.tsx"
+      ],
+      "@/components/goodui/date-picker": [
+        "../registry/components/core/date-picker.tsx"
+      ],
+      "@/components/goodui/multi-step-form": [
+        "../registry/components/core/multi-step-form.tsx"
+      ],
+      "@/components/goodui/number-input": [
+        "../registry/components/core/number-input.tsx"
+      ],
+      "@/components/goodui/rating": [
+        "../registry/components/core/rating.tsx"
+      ],
+      "@/components/goodui/toggle-group": [
+        "../registry/components/core/toggle-group.tsx"
+      ],
+      "@/components/goodui/table": [
+        "../registry/components/core/table.tsx"
+      ],
+      "@/components/goodui/data-grid": [
+        "../registry/components/core/data-grid.tsx"
+      ],
+      "@/components/goodui/chat-message": [
+        "../registry/components/ai/chat-message.tsx"
+      ],
+      "@/components/goodui/streaming-text": [
+        "../registry/components/ai/streaming-text.tsx"
+      ],
+      "@/components/goodui/tool-call": [
+        "../registry/components/ai/tool-call.tsx"
+      ],
+      "@/components/goodui/reasoning-block": [
+        "../registry/components/ai/reasoning-block.tsx"
+      ],
+      "@/components/goodui/model-picker": [
+        "../registry/components/ai/model-picker.tsx"
+      ],
+      "@/components/goodui/chat-composer": [
+        "../registry/components/ai/chat-composer.tsx"
+      ],
+      "@/components/goodui/citations": [
+        "../registry/components/ai/citations.tsx"
+      ],
+      "@/components/goodui/agent-plan": [
+        "../registry/components/ai/agent-plan.tsx"
+      ],
+      "@/components/goodui/token-meter": [
+        "../registry/components/ai/token-meter.tsx"
+      ],
+      "@/components/goodui/voice-orb": [
+        "../registry/components/ai/voice-orb.tsx"
+      ],
+      "@/components/goodui/diff-view": [
+        "../registry/components/ai/diff-view.tsx"
+      ],
+      "@/components/goodui/code-block": [
+        "../registry/components/ai/code-block.tsx"
+      ],
+      "@/components/goodui/suggestion-chips": [
+        "../registry/components/ai/suggestion-chips.tsx"
+      ],
+      "@/components/goodui/thread-list": [
+        "../registry/components/ai/thread-list.tsx"
+      ],
+      "@/components/goodui/eval-score": [
+        "../registry/components/ai/eval-score.tsx"
+      ],
+      "@/components/goodui/typing-indicator": [
+        "../registry/components/ai/typing-indicator.tsx"
+      ],
+      "@/components/goodui/area-chart": [
+        "../registry/components/charts/area-chart.tsx"
+      ],
+      "@/components/goodui/line-chart": [
+        "../registry/components/charts/line-chart.tsx"
+      ],
+      "@/components/goodui/bar-chart": [
+        "../registry/components/charts/bar-chart.tsx"
+      ],
+      "@/components/goodui/donut-chart": [
+        "../registry/components/charts/donut-chart.tsx"
+      ],
+      "@/components/goodui/radial-progress": [
+        "../registry/components/charts/radial-progress.tsx"
+      ],
+      "@/components/goodui/heatmap": [
+        "../registry/components/charts/heatmap.tsx"
+      ],
+      "@/components/goodui/funnel-chart": [
+        "../registry/components/charts/funnel-chart.tsx"
+      ],
+      "@/components/goodui/gauge": [
+        "../registry/components/charts/gauge.tsx"
+      ],
+      "@/components/goodui/bump-chart": [
+        "../registry/components/charts/bump-chart.tsx"
+      ],
+      "@/components/goodui/treemap": [
+        "../registry/components/charts/treemap.tsx"
+      ],
+      "@/components/goodui/timeline-chart": [
+        "../registry/components/charts/timeline-chart.tsx"
+      ],
+      "@/components/goodui/waterfall-chart": [
+        "../registry/components/charts/waterfall-chart.tsx"
+      ],
+      "@/components/goodui/kpi-trend": [
+        "../registry/components/charts/kpi-trend.tsx"
+      ],
+      "@/components/goodui/chart-legend": [
+        "../registry/components/charts/chart-legend.tsx"
+      ],
+      "@/registry/*": [
+        "../registry/*"
+      ],
+      "@/components/slotgrid/*": [
+        "../components/slotgrid/*"
+      ],
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  }
+}
